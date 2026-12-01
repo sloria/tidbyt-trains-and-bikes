@@ -14,5 +14,5 @@ def init_sentry() -> None:
     sentry_sdk.init(
         dsn=settings.SENTRY_DSN,
         environment=settings.SENTRY_ENV,
-        include_local_variables=False,
+        data_collection={"stack_frame_variables": False},
     )
