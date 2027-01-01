@@ -25,7 +25,7 @@ wheels = [
 
 [[package]]
 name = "app"
-version = "26.2.0"
+version = "26.2.1"
 source = { editable = "." }
 dependencies = [
     { name = "environs" },
